@@ -1,0 +1,2 @@
+ call to implicitly-deleted default constructor of 'std::hash<Tuple<bool, DafnySequence<char>>>'
+ invalid operands to binary expression ('const Tuple<bool, DafnySequence<char>>' and 'const Tuple<bool, DafnySequence<char>>')

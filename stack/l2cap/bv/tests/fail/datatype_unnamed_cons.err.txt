@@ -1,0 +1,2 @@
+ no member named '_h0' in '_module::b'; did you mean '_a0'?
+ use of undeclared identifier '_h0'; did you mean '_a0'?

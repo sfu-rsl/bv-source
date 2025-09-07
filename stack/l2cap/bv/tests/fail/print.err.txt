@@ -1,0 +1,2 @@
+ candidate function template not viable: no known conversion from '_module::d' to 'const std::error_code' for 2nd argument
+ invalid operands to binary expression ('std::ostream' (aka 'basic_ostream<char>') and '_module::d')

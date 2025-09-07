@@ -1,0 +1,13 @@
+
+Dafny program verifier finished with 4 verified, 0 errors
+fail/object_seq.dfy(11,21): Error: compilation of seq<TRAIT> is not supported; consider introducing a ghost
+   |
+11 | method NotNullFilter(blocks: seq<object?>) returns (result: set<uint16>)
+   |                      ^^^^^^
+
+fail/object_seq.dfy(11,21): Error: compilation of seq<TRAIT> is not supported; consider introducing a ghost
+   |
+11 | method NotNullFilter(blocks: seq<object?>) returns (result: set<uint16>)
+   |                      ^^^^^^
+
+Translation was aborted because errors were found

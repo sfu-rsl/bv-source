@@ -1,0 +1,1 @@
+ invalid operands to binary expression ('DafnyArray<uint8>' (aka 'DafnyArray<unsigned char>') and 'DafnyArray<unsigned char>')

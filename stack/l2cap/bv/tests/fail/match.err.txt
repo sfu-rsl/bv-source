@@ -1,0 +1,3 @@
+ expected ';' after expression
+ expression result unused [-Werror,-Wunused-value]
+ use of undeclared identifier '_source0'

@@ -1,0 +1,3 @@
+ must use 'struct' tag to refer to type 'n' in this scope
+ no matching function for call to 'make_shared'
+ no viable overloaded '='

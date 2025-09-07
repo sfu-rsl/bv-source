@@ -1,0 +1,1 @@
+ explicitly assigning value of variable of type 'std::shared_ptr<_module::C>' to itself [-Werror,-Wself-assign-overloaded]

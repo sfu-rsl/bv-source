@@ -1,0 +1,9 @@
+ attempt to use a deleted function
+ call to deleted member function 'operator='
+ call to implicitly-deleted copy constructor of '__detail::_Hashtable_base<Tuple0, Tuple0, _Identity, equal_to<Tuple0>, hash<Tuple0>, _Mod_range_hashing, _Default_ranged_hash, _Hashtable_traits<true, true, true>>'
+ call to implicitly-deleted default constructor of 'std::unordered_set<Tuple0>'
+ call to implicitly-deleted default constructor of 'std::unordered_set<Tuple0>::hasher' (aka 'std::hash<Tuple0>')
+ cannot use 'throw' with exceptions disabled
+ invalid operands to binary expression ('const Tuple0' and 'const Tuple0')
+ static_assert failed due to requirement 'std::__is_invocable<const std::hash<Tuple0> &, const Tuple0 &>{}' "hash function must be invocable with an argument of key type"
+ type 'const std::hash<Tuple0>' does not provide a call operator

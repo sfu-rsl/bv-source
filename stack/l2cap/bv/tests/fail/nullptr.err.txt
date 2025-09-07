@@ -1,0 +1,4 @@
+ cannot initialize return object of type 'int' with an rvalue of type 'nullptr_t'
+ expected member name or ';' after declaration specifiers
+ expected unqualified-id
+ unknown type name 'object'

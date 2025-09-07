@@ -1,0 +1,1 @@
+ no viable conversion from '_module::Foo *' to 'std::shared_ptr<_module::Foo>'

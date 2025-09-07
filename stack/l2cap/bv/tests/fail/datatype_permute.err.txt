@@ -1,0 +1,2 @@
+ field has incomplete type '_module::b'
+ variable has incomplete type '_module::b'

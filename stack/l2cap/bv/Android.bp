@@ -1,0 +1,89 @@
+package {
+    // See: http://go/android-license-faq
+    // A large-scale-change added 'default_applicable_licenses' to import
+    // all of the 'license_kinds' from "system_bt_license"
+    // to get the below license kinds:
+    //   SPDX-license-identifier-Apache-2.0
+    //   SPDX-license-identifier-BSD
+    default_applicable_licenses: ["system_bt_license"],
+}
+
+/*
+ * NOTE:
+ * The following runs dafny twice, but there's no need to run make separately. It assumes that
+ * dafny binaries are available under dafny/.
+ */
+
+//cc_library_static {
+//    name: "libbv",
+//    defaults: ["fluoride_defaults"],
+//    local_include_dirs: [
+//        "dafny_entries",
+//    ],
+//    include_dirs: [
+//        "system/bt",
+//    ],
+//    export_include_dirs: [
+//        "dafny_entries",
+//    ],
+//    generated_headers: [
+//        "generated_h_from_dafny",
+//    ],
+//    srcs: [
+//        "dafny_entries/*.cc",
+//    ],
+//    generated_sources: [
+//        "generated_cpp_from_dafny",
+//    ],
+//    host_supported: true,
+//}
+//
+//genrule {
+//    name: "generated_h_from_dafny",
+//    srcs: [ "src/*.dfy" ],
+//    cmd: "$(location) translate --unicode-char false --output $(genDir)/generated.cpp cpp $(in)",
+//    out: [ "the_pro.h" ],
+//    tool_files: [ "dafny/dafny", "dafny/**/*" ]
+//}
+//
+//genrule {
+//    name: "generated_cpp_from_dafny",
+//    srcs: [ "src/*.dfy" ],
+//    cmd: "$(location) translate --unicode-char false --output $(out) cpp $(in)",
+//    out: [ "generated.cpp" ],
+//    tool_files: [ "dafny/dafny", "dafny/**/*" ]
+//}
+
+/*
+ * NOTE:
+ * The following assumes that make has generated all *.cpp and *.h files already.
+ */
+
+cc_library_static {
+    name: "libbv",
+    defaults: ["fluoride_defaults"],
+    local_include_dirs: [
+        "generated",
+        "shim",
+        "shim/include",
+    ],
+    include_dirs: [
+        "system/bt",
+        "system/bt/stack/include",
+        "system/bt/stack/l2cap",
+    ],
+    export_include_dirs: [
+    ],
+    cflags: [
+        "-Wno-unused-label",
+        "-Wno-unused-variable",
+        "-fexceptions",
+    ],
+    srcs: [
+        "generated/*.cpp",
+        "shim/*.cc",
+        "shim/externals/*.cc",
+        "shim/transition/*.cc",
+    ],
+    host_supported: true,
+}
